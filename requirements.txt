@@ -1,0 +1,6 @@
+flask
+spacy[transformers]
+sentence-transformers
+pdfplumber
+python-docx
+gunicorn

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerLens - AI Resume Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>🎯 CareerLens</h1>
+        <p>Instant Resume-to-Job-Description Analysis</p>
+    </header>
+
+    <main>
+        <form id="analysis-form">
+            <div class="form-group">
+                <label for="resume">1. Upload Your Resume (PDF or DOCX)</label>
+                <input type="file" id="resume" name="resume" accept=".pdf,.docx" required>
+            </div>
+
+            <div class="form-group">
+                <label for="job_description">2. Paste the Job Description</label>
+                <textarea id="job_description" name="job_description" rows="12" placeholder="Paste the full job description here..." required></textarea>
+            </div>
+
+            <button type="submit" id="analyze-button">Analyze My Match</button>
+        </form>
+
+        <div id="loading" class="results-box" style="display:none;">
+            <p>🧠 Analyzing... This may take a moment.</p>
+        </div>
+
+        <div id="results" class="results-box" style="display:none;">
+            <h3>Your Analysis</h3>
+
+            <div class="score-card">
+                <h4>ATS Match Score</h4>
+                <p id="ats-score">0%</p>
+            </div>
+
+            <div class="skills-analysis">
+                <div class="skills-column">
+                    <h4>✅ Skills You Have</h4>
+                    <ul id="skills-have"></ul>
+                </div>
+                <div class="skills-column">
+                    <h4>💡 Skills to Improve</h4>
+                    <ul id="skills-needed"></ul>
+                </div>
+            </div>
+        </div>
+
+        <div id="error" class="results-box" style="display:none; color: red;"></div>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

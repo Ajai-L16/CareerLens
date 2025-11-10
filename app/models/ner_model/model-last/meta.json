@@ -1,0 +1,106 @@
+{
+  "lang":"en",
+  "name":"pipeline",
+  "version":"0.0.0",
+  "spacy_version":">=3.8.2,<3.9.0",
+  "description":"",
+  "author":"",
+  "email":"",
+  "url":"",
+  "license":"",
+  "spacy_git_version":"63f1b53",
+  "vectors":{
+    "width":0,
+    "vectors":0,
+    "keys":0,
+    "name":null,
+    "mode":"default"
+  },
+  "labels":{
+    "tok2vec":[
+
+    ],
+    "ner":[
+      "College Name",
+      "Companies worked at",
+      "Degree",
+      "Designation",
+      "Email Address",
+      "Graduation Year",
+      "Location",
+      "Name",
+      "Skills",
+      "Years of Experience"
+    ]
+  },
+  "pipeline":[
+    "tok2vec",
+    "ner"
+  ],
+  "components":[
+    "tok2vec",
+    "ner"
+  ],
+  "disabled":[
+
+  ],
+  "performance":{
+    "ents_f":0.9419448476,
+    "ents_p":0.9516129032,
+    "ents_r":0.9324712644,
+    "ents_per_type":{
+      "Email Address":{
+        "p":1.0,
+        "r":1.0,
+        "f":1.0
+      },
+      "Designation":{
+        "p":0.9621212121,
+        "r":0.9338235294,
+        "f":0.947761194
+      },
+      "Graduation Year":{
+        "p":0.9565217391,
+        "r":0.9166666667,
+        "f":0.9361702128
+      },
+      "Skills":{
+        "p":0.8888888889,
+        "r":0.9448818898,
+        "f":0.9160305344
+      },
+      "College Name":{
+        "p":0.9541284404,
+        "r":0.9904761905,
+        "f":0.9719626168
+      },
+      "Degree":{
+        "p":0.9733333333,
+        "r":0.9125,
+        "f":0.9419354839
+      },
+      "Years of Experience":{
+        "p":1.0,
+        "r":1.0,
+        "f":1.0
+      },
+      "Location":{
+        "p":0.8787878788,
+        "r":0.935483871,
+        "f":0.90625
+      },
+      "Name":{
+        "p":1.0,
+        "r":1.0,
+        "f":1.0
+      },
+      "Companies worked at":{
+        "p":0.9879518072,
+        "r":0.8118811881,
+        "f":0.8913043478
+      }
+    },
+    "tok2vec_loss":4982.1686498644,
+    "ner_loss":244.3193969727
+  }
+}
